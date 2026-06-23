@@ -52,3 +52,9 @@ Route::get('video', function () {
 Route::get('link', function () {
     return view('client.pages.post-link');
 })->name('link');
+
+Route::post('store-contact',[ContactController::class,'store']);
+
+Route::get('view',function(){
+    view('client.pages.view');
+})->name('view');

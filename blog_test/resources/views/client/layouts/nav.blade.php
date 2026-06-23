@@ -1,5 +1,5 @@
 <nav class="navbar navbar-expand-lg navigation menu-white">
-    <a class="navbar-brand" href="#">
+    <a class="navbar-brand" href="{{ route('home') }}">
         <img src="{{ asset('client/images/logo-w.png') }}" alt="" class="img-fluid">
     </a>
 
